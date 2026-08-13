@@ -15,9 +15,9 @@ def ping_respond():
         try:
             count = int(input("Adet Giriniz\n-->"))
             if count < 1:
-                raise ValueError("Sayı Değeri En az 1 Olmalıdır")
+                raise ProcessLookupError("Sayı Değeri En az 1 Olmalıdır")
             return count
-        except ValueError as err:
+        except ProcessLookupError as err:
             print(err)
             return count_take()
         except:
