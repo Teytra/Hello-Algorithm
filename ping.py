@@ -8,8 +8,6 @@ def ping_respond():
         except:
             print("Hatalı Url Lütfen Tekrar Giriniz")
             return url_take()
-    
-
     url = url_take()
     def count_take():
         try:
@@ -25,5 +23,4 @@ def ping_respond():
             return count_take()
     count = count_take()
     ping(url,count=count, verbose=True)
-    
 ping_respond()

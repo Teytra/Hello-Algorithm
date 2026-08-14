@@ -6,7 +6,6 @@ def otuzbir():
         except:
             print("Lütfen Sayı Giriniz")
             return sayi_alma()
-
     sayi = sayi_alma()
     def sayi_islem(i):
         if i < 0:
