@@ -2,7 +2,7 @@ import subprocess
 def main():
     def request():
         def tercih():
-            istek = input("Ping Atma(A)\nFibonacci(B)\nYazı Hizalama(C)\n-->").upper()
+            istek = input("Ping Atma(A)\nFibonacci(B)\nYazı Hizalama(C)\n31 Laneti(D)\n-->").upper()
             return istek
 
         talep = tercih()
@@ -12,6 +12,8 @@ def main():
             elif talep == 'B':
                 break
             elif talep == 'C':
+                break
+            elif talep == 'D':
                 break
             else:
                 print("Lütfen Seçenekteki Karakterler Dışına Çıkmayın")
@@ -25,5 +27,7 @@ def main():
             subprocess.run(["python", "fibonacci.py"])
         elif i == 'C':
             subprocess.run(["python", "hiza.py"])
+        elif i == 'D':
+            subprocess.run(["python", "otuzbir.py"])
     orientation(request)
 main()
